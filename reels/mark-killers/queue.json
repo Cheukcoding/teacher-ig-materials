@@ -7,7 +7,7 @@
     "share_to_feed": true,
     "is_ai_generated": true
   },
-  "status": "29 reels, all sourced from June 2026 examiner reports; scheduled Tue Thu Sat 19:58 London from 29 Dec 2026",
+  "status": "29 reels, all sourced from June 2026 examiner reports; Thu and Sat 19:58 London from 31 Dec 2026",
   "items": [
     {
       "n": 1,
@@ -17,8 +17,8 @@
       "cover": "01-G01-cover.jpg",
       "caption": "01-G01.txt",
       "state": "scheduled",
-      "suggested": "2026-12-29 20:00 Europe/London",
-      "scheduled": "2026-12-29 19:58 Europe/London",
+      "suggested": "2026-12-31 20:00 Europe/London",
+      "scheduled": "2026-12-31 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -29,8 +29,8 @@
       "cover": "02-A01-cover.jpg",
       "caption": "02-A01.txt",
       "state": "scheduled",
-      "suggested": "2026-12-31 20:00 Europe/London",
-      "scheduled": "2026-12-31 19:58 Europe/London",
+      "suggested": "2027-01-02 20:00 Europe/London",
+      "scheduled": "2027-01-02 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -41,8 +41,8 @@
       "cover": "03-G02-cover.jpg",
       "caption": "03-G02.txt",
       "state": "scheduled",
-      "suggested": "2027-01-02 20:00 Europe/London",
-      "scheduled": "2027-01-02 19:58 Europe/London",
+      "suggested": "2027-01-07 20:00 Europe/London",
+      "scheduled": "2027-01-07 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -53,8 +53,8 @@
       "cover": "04-A02-cover.jpg",
       "caption": "04-A02.txt",
       "state": "scheduled",
-      "suggested": "2027-01-05 20:00 Europe/London",
-      "scheduled": "2027-01-05 19:58 Europe/London",
+      "suggested": "2027-01-09 20:00 Europe/London",
+      "scheduled": "2027-01-09 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -65,8 +65,8 @@
       "cover": "05-U301-cover.jpg",
       "caption": "05-U301.txt",
       "state": "scheduled",
-      "suggested": "2027-01-07 20:00 Europe/London",
-      "scheduled": "2027-01-07 19:58 Europe/London",
+      "suggested": "2027-01-14 20:00 Europe/London",
+      "scheduled": "2027-01-14 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -77,8 +77,8 @@
       "cover": "06-G04-cover.jpg",
       "caption": "06-G04.txt",
       "state": "scheduled",
-      "suggested": "2027-01-09 20:00 Europe/London",
-      "scheduled": "2027-01-09 19:58 Europe/London",
+      "suggested": "2027-01-16 20:00 Europe/London",
+      "scheduled": "2027-01-16 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -89,8 +89,8 @@
       "cover": "07-A08-cover.jpg",
       "caption": "07-A08.txt",
       "state": "scheduled",
-      "suggested": "2027-01-12 20:00 Europe/London",
-      "scheduled": "2027-01-12 19:58 Europe/London",
+      "suggested": "2027-01-21 20:00 Europe/London",
+      "scheduled": "2027-01-21 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -101,8 +101,8 @@
       "cover": "08-G06-cover.jpg",
       "caption": "08-G06.txt",
       "state": "scheduled",
-      "suggested": "2027-01-14 20:00 Europe/London",
-      "scheduled": "2027-01-14 19:58 Europe/London",
+      "suggested": "2027-01-23 20:00 Europe/London",
+      "scheduled": "2027-01-23 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -113,8 +113,8 @@
       "cover": "09-A09-cover.jpg",
       "caption": "09-A09.txt",
       "state": "scheduled",
-      "suggested": "2027-01-16 20:00 Europe/London",
-      "scheduled": "2027-01-16 19:58 Europe/London",
+      "suggested": "2027-01-28 20:00 Europe/London",
+      "scheduled": "2027-01-28 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -125,8 +125,8 @@
       "cover": "10-G03-cover.jpg",
       "caption": "10-G03.txt",
       "state": "scheduled",
-      "suggested": "2027-01-19 20:00 Europe/London",
-      "scheduled": "2027-01-19 19:58 Europe/London",
+      "suggested": "2027-01-30 20:00 Europe/London",
+      "scheduled": "2027-01-30 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -137,8 +137,8 @@
       "cover": "11-A07-cover.jpg",
       "caption": "11-A07.txt",
       "state": "scheduled",
-      "suggested": "2027-01-21 20:00 Europe/London",
-      "scheduled": "2027-01-21 19:58 Europe/London",
+      "suggested": "2027-02-04 20:00 Europe/London",
+      "scheduled": "2027-02-04 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -149,8 +149,8 @@
       "cover": "12-U302-cover.jpg",
       "caption": "12-U302.txt",
       "state": "scheduled",
-      "suggested": "2027-01-23 20:00 Europe/London",
-      "scheduled": "2027-01-23 19:58 Europe/London",
+      "suggested": "2027-02-06 20:00 Europe/London",
+      "scheduled": "2027-02-06 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -161,8 +161,8 @@
       "cover": "13-G05-cover.jpg",
       "caption": "13-G05.txt",
       "state": "scheduled",
-      "suggested": "2027-01-26 20:00 Europe/London",
-      "scheduled": "2027-01-26 19:58 Europe/London",
+      "suggested": "2027-02-11 20:00 Europe/London",
+      "scheduled": "2027-02-11 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -173,8 +173,8 @@
       "cover": "14-A10-cover.jpg",
       "caption": "14-A10.txt",
       "state": "scheduled",
-      "suggested": "2027-01-28 20:00 Europe/London",
-      "scheduled": "2027-01-28 19:58 Europe/London",
+      "suggested": "2027-02-13 20:00 Europe/London",
+      "scheduled": "2027-02-13 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -185,8 +185,8 @@
       "cover": "15-G08-cover.jpg",
       "caption": "15-G08.txt",
       "state": "scheduled",
-      "suggested": "2027-01-30 20:00 Europe/London",
-      "scheduled": "2027-01-30 19:58 Europe/London",
+      "suggested": "2027-02-18 20:00 Europe/London",
+      "scheduled": "2027-02-18 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -197,8 +197,8 @@
       "cover": "16-A04-cover.jpg",
       "caption": "16-A04.txt",
       "state": "scheduled",
-      "suggested": "2027-02-02 20:00 Europe/London",
-      "scheduled": "2027-02-02 19:58 Europe/London",
+      "suggested": "2027-02-20 20:00 Europe/London",
+      "scheduled": "2027-02-20 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -209,8 +209,8 @@
       "cover": "17-G07-cover.jpg",
       "caption": "17-G07.txt",
       "state": "scheduled",
-      "suggested": "2027-02-04 20:00 Europe/London",
-      "scheduled": "2027-02-04 19:58 Europe/London",
+      "suggested": "2027-02-25 20:00 Europe/London",
+      "scheduled": "2027-02-25 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -221,8 +221,8 @@
       "cover": "18-A06-cover.jpg",
       "caption": "18-A06.txt",
       "state": "scheduled",
-      "suggested": "2027-02-06 20:00 Europe/London",
-      "scheduled": "2027-02-06 19:58 Europe/London",
+      "suggested": "2027-02-27 20:00 Europe/London",
+      "scheduled": "2027-02-27 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -233,8 +233,8 @@
       "cover": "19-U303-cover.jpg",
       "caption": "19-U303.txt",
       "state": "scheduled",
-      "suggested": "2027-02-09 20:00 Europe/London",
-      "scheduled": "2027-02-09 19:58 Europe/London",
+      "suggested": "2027-03-04 20:00 Europe/London",
+      "scheduled": "2027-03-04 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -245,8 +245,8 @@
       "cover": "20-A03-cover.jpg",
       "caption": "20-A03.txt",
       "state": "scheduled",
-      "suggested": "2027-02-11 20:00 Europe/London",
-      "scheduled": "2027-02-11 19:58 Europe/London",
+      "suggested": "2027-03-06 20:00 Europe/London",
+      "scheduled": "2027-03-06 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -257,8 +257,8 @@
       "cover": "21-A05-cover.jpg",
       "caption": "21-A05.txt",
       "state": "scheduled",
-      "suggested": "2027-02-13 20:00 Europe/London",
-      "scheduled": "2027-02-13 19:58 Europe/London",
+      "suggested": "2027-03-11 20:00 Europe/London",
+      "scheduled": "2027-03-11 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -269,8 +269,8 @@
       "cover": "22-A11-cover.jpg",
       "caption": "22-A11.txt",
       "state": "scheduled",
-      "suggested": "2027-02-16 20:00 Europe/London",
-      "scheduled": "2027-02-16 19:58 Europe/London",
+      "suggested": "2027-03-13 20:00 Europe/London",
+      "scheduled": "2027-03-13 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -281,8 +281,8 @@
       "cover": "23-A12-cover.jpg",
       "caption": "23-A12.txt",
       "state": "scheduled",
-      "suggested": "2027-02-18 20:00 Europe/London",
-      "scheduled": "2027-02-18 19:58 Europe/London",
+      "suggested": "2027-03-18 20:00 Europe/London",
+      "scheduled": "2027-03-18 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -293,8 +293,8 @@
       "cover": "24-G09-cover.jpg",
       "caption": "24-G09.txt",
       "state": "scheduled",
-      "suggested": "2027-02-20 20:00 Europe/London",
-      "scheduled": "2027-02-20 19:58 Europe/London",
+      "suggested": "2027-03-20 20:00 Europe/London",
+      "scheduled": "2027-03-20 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -305,8 +305,8 @@
       "cover": "25-U304-cover.jpg",
       "caption": "25-U304.txt",
       "state": "scheduled",
-      "suggested": "2027-02-23 20:00 Europe/London",
-      "scheduled": "2027-02-23 19:58 Europe/London",
+      "suggested": "2027-03-25 20:00 Europe/London",
+      "scheduled": "2027-03-25 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -317,8 +317,8 @@
       "cover": "26-A13-cover.jpg",
       "caption": "26-A13.txt",
       "state": "scheduled",
-      "suggested": "2027-02-25 20:00 Europe/London",
-      "scheduled": "2027-02-25 19:58 Europe/London",
+      "suggested": "2027-03-27 20:00 Europe/London",
+      "scheduled": "2027-03-27 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -329,8 +329,8 @@
       "cover": "27-G10-cover.jpg",
       "caption": "27-G10.txt",
       "state": "scheduled",
-      "suggested": "2027-02-27 20:00 Europe/London",
-      "scheduled": "2027-02-27 19:58 Europe/London",
+      "suggested": "2027-04-01 20:00 Europe/London",
+      "scheduled": "2027-04-01 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -341,8 +341,8 @@
       "cover": "28-A14-cover.jpg",
       "caption": "28-A14.txt",
       "state": "scheduled",
-      "suggested": "2027-03-02 20:00 Europe/London",
-      "scheduled": "2027-03-02 19:58 Europe/London",
+      "suggested": "2027-04-03 20:00 Europe/London",
+      "scheduled": "2027-04-03 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -353,8 +353,8 @@
       "cover": "29-G11-cover.jpg",
       "caption": "29-G11.txt",
       "state": "scheduled",
-      "suggested": "2027-03-04 20:00 Europe/London",
-      "scheduled": "2027-03-04 19:58 Europe/London",
+      "suggested": "2027-04-08 20:00 Europe/London",
+      "scheduled": "2027-04-08 19:58 Europe/London",
       "media_id": null
     }
   ]
