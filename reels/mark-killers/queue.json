@@ -1,5 +1,5 @@
 {
-  "series": "Mark Killers Season 1",
+  "series": "Mark Killers (June 2026 reports, then 2025 past papers)",
   "account": "mrbusiness.al.gcse",
   "ig_user_id": "28821804550769956",
   "raw_base": "https://raw.githubusercontent.com/Cheukcoding/teacher-ig-materials/main/reels/mark-killers/",
@@ -7,7 +7,7 @@
     "share_to_feed": true,
     "is_ai_generated": true
   },
-  "status": "29 reels, all sourced from June 2026 examiner reports; Thu and Sat 19:58 London from 31 Dec 2026",
+  "status": "49 reels: 29 from the June 2026 examiner reports (n 1 to 29), then 20 from the 2025 past papers (n 30 to 49); Tue, Thu and Sat 19:58 London from 31 Dec 2026 to 22 Apr 2027",
   "items": [
     {
       "n": 1,
@@ -41,8 +41,8 @@
       "cover": "03-G02-cover.jpg",
       "caption": "03-G02.txt",
       "state": "scheduled",
-      "suggested": "2027-01-07 20:00 Europe/London",
-      "scheduled": "2027-01-07 19:58 Europe/London",
+      "suggested": "2027-01-05 20:00 Europe/London",
+      "scheduled": "2027-01-05 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -53,8 +53,8 @@
       "cover": "04-A02-cover.jpg",
       "caption": "04-A02.txt",
       "state": "scheduled",
-      "suggested": "2027-01-09 20:00 Europe/London",
-      "scheduled": "2027-01-09 19:58 Europe/London",
+      "suggested": "2027-01-07 20:00 Europe/London",
+      "scheduled": "2027-01-07 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -65,8 +65,8 @@
       "cover": "05-U301-cover.jpg",
       "caption": "05-U301.txt",
       "state": "scheduled",
-      "suggested": "2027-01-14 20:00 Europe/London",
-      "scheduled": "2027-01-14 19:58 Europe/London",
+      "suggested": "2027-01-09 20:00 Europe/London",
+      "scheduled": "2027-01-09 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -77,8 +77,8 @@
       "cover": "06-G04-cover.jpg",
       "caption": "06-G04.txt",
       "state": "scheduled",
-      "suggested": "2027-01-16 20:00 Europe/London",
-      "scheduled": "2027-01-16 19:58 Europe/London",
+      "suggested": "2027-01-12 20:00 Europe/London",
+      "scheduled": "2027-01-12 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -89,8 +89,8 @@
       "cover": "07-A08-cover.jpg",
       "caption": "07-A08.txt",
       "state": "scheduled",
-      "suggested": "2027-01-21 20:00 Europe/London",
-      "scheduled": "2027-01-21 19:58 Europe/London",
+      "suggested": "2027-01-14 20:00 Europe/London",
+      "scheduled": "2027-01-14 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -101,8 +101,8 @@
       "cover": "08-G06-cover.jpg",
       "caption": "08-G06.txt",
       "state": "scheduled",
-      "suggested": "2027-01-23 20:00 Europe/London",
-      "scheduled": "2027-01-23 19:58 Europe/London",
+      "suggested": "2027-01-16 20:00 Europe/London",
+      "scheduled": "2027-01-16 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -113,8 +113,8 @@
       "cover": "09-A09-cover.jpg",
       "caption": "09-A09.txt",
       "state": "scheduled",
-      "suggested": "2027-01-28 20:00 Europe/London",
-      "scheduled": "2027-01-28 19:58 Europe/London",
+      "suggested": "2027-01-19 20:00 Europe/London",
+      "scheduled": "2027-01-19 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -125,8 +125,8 @@
       "cover": "10-G03-cover.jpg",
       "caption": "10-G03.txt",
       "state": "scheduled",
-      "suggested": "2027-01-30 20:00 Europe/London",
-      "scheduled": "2027-01-30 19:58 Europe/London",
+      "suggested": "2027-01-21 20:00 Europe/London",
+      "scheduled": "2027-01-21 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -137,8 +137,8 @@
       "cover": "11-A07-cover.jpg",
       "caption": "11-A07.txt",
       "state": "scheduled",
-      "suggested": "2027-02-04 20:00 Europe/London",
-      "scheduled": "2027-02-04 19:58 Europe/London",
+      "suggested": "2027-01-23 20:00 Europe/London",
+      "scheduled": "2027-01-23 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -149,8 +149,8 @@
       "cover": "12-U302-cover.jpg",
       "caption": "12-U302.txt",
       "state": "scheduled",
-      "suggested": "2027-02-06 20:00 Europe/London",
-      "scheduled": "2027-02-06 19:58 Europe/London",
+      "suggested": "2027-01-26 20:00 Europe/London",
+      "scheduled": "2027-01-26 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -161,8 +161,8 @@
       "cover": "13-G05-cover.jpg",
       "caption": "13-G05.txt",
       "state": "scheduled",
-      "suggested": "2027-02-11 20:00 Europe/London",
-      "scheduled": "2027-02-11 19:58 Europe/London",
+      "suggested": "2027-01-28 20:00 Europe/London",
+      "scheduled": "2027-01-28 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -173,8 +173,8 @@
       "cover": "14-A10-cover.jpg",
       "caption": "14-A10.txt",
       "state": "scheduled",
-      "suggested": "2027-02-13 20:00 Europe/London",
-      "scheduled": "2027-02-13 19:58 Europe/London",
+      "suggested": "2027-01-30 20:00 Europe/London",
+      "scheduled": "2027-01-30 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -185,8 +185,8 @@
       "cover": "15-G08-cover.jpg",
       "caption": "15-G08.txt",
       "state": "scheduled",
-      "suggested": "2027-02-18 20:00 Europe/London",
-      "scheduled": "2027-02-18 19:58 Europe/London",
+      "suggested": "2027-02-02 20:00 Europe/London",
+      "scheduled": "2027-02-02 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -197,8 +197,8 @@
       "cover": "16-A04-cover.jpg",
       "caption": "16-A04.txt",
       "state": "scheduled",
-      "suggested": "2027-02-20 20:00 Europe/London",
-      "scheduled": "2027-02-20 19:58 Europe/London",
+      "suggested": "2027-02-04 20:00 Europe/London",
+      "scheduled": "2027-02-04 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -209,8 +209,8 @@
       "cover": "17-G07-cover.jpg",
       "caption": "17-G07.txt",
       "state": "scheduled",
-      "suggested": "2027-02-25 20:00 Europe/London",
-      "scheduled": "2027-02-25 19:58 Europe/London",
+      "suggested": "2027-02-06 20:00 Europe/London",
+      "scheduled": "2027-02-06 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -221,8 +221,8 @@
       "cover": "18-A06-cover.jpg",
       "caption": "18-A06.txt",
       "state": "scheduled",
-      "suggested": "2027-02-27 20:00 Europe/London",
-      "scheduled": "2027-02-27 19:58 Europe/London",
+      "suggested": "2027-02-09 20:00 Europe/London",
+      "scheduled": "2027-02-09 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -233,8 +233,8 @@
       "cover": "19-U303-cover.jpg",
       "caption": "19-U303.txt",
       "state": "scheduled",
-      "suggested": "2027-03-04 20:00 Europe/London",
-      "scheduled": "2027-03-04 19:58 Europe/London",
+      "suggested": "2027-02-11 20:00 Europe/London",
+      "scheduled": "2027-02-11 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -245,8 +245,8 @@
       "cover": "20-A03-cover.jpg",
       "caption": "20-A03.txt",
       "state": "scheduled",
-      "suggested": "2027-03-06 20:00 Europe/London",
-      "scheduled": "2027-03-06 19:58 Europe/London",
+      "suggested": "2027-02-13 20:00 Europe/London",
+      "scheduled": "2027-02-13 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -257,8 +257,8 @@
       "cover": "21-A05-cover.jpg",
       "caption": "21-A05.txt",
       "state": "scheduled",
-      "suggested": "2027-03-11 20:00 Europe/London",
-      "scheduled": "2027-03-11 19:58 Europe/London",
+      "suggested": "2027-02-16 20:00 Europe/London",
+      "scheduled": "2027-02-16 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -269,8 +269,8 @@
       "cover": "22-A11-cover.jpg",
       "caption": "22-A11.txt",
       "state": "scheduled",
-      "suggested": "2027-03-13 20:00 Europe/London",
-      "scheduled": "2027-03-13 19:58 Europe/London",
+      "suggested": "2027-02-18 20:00 Europe/London",
+      "scheduled": "2027-02-18 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -281,8 +281,8 @@
       "cover": "23-A12-cover.jpg",
       "caption": "23-A12.txt",
       "state": "scheduled",
-      "suggested": "2027-03-18 20:00 Europe/London",
-      "scheduled": "2027-03-18 19:58 Europe/London",
+      "suggested": "2027-02-20 20:00 Europe/London",
+      "scheduled": "2027-02-20 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -293,8 +293,8 @@
       "cover": "24-G09-cover.jpg",
       "caption": "24-G09.txt",
       "state": "scheduled",
-      "suggested": "2027-03-20 20:00 Europe/London",
-      "scheduled": "2027-03-20 19:58 Europe/London",
+      "suggested": "2027-02-23 20:00 Europe/London",
+      "scheduled": "2027-02-23 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -305,8 +305,8 @@
       "cover": "25-U304-cover.jpg",
       "caption": "25-U304.txt",
       "state": "scheduled",
-      "suggested": "2027-03-25 20:00 Europe/London",
-      "scheduled": "2027-03-25 19:58 Europe/London",
+      "suggested": "2027-02-25 20:00 Europe/London",
+      "scheduled": "2027-02-25 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -317,8 +317,8 @@
       "cover": "26-A13-cover.jpg",
       "caption": "26-A13.txt",
       "state": "scheduled",
-      "suggested": "2027-03-27 20:00 Europe/London",
-      "scheduled": "2027-03-27 19:58 Europe/London",
+      "suggested": "2027-02-27 20:00 Europe/London",
+      "scheduled": "2027-02-27 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -329,8 +329,8 @@
       "cover": "27-G10-cover.jpg",
       "caption": "27-G10.txt",
       "state": "scheduled",
-      "suggested": "2027-04-01 20:00 Europe/London",
-      "scheduled": "2027-04-01 19:58 Europe/London",
+      "suggested": "2027-03-02 20:00 Europe/London",
+      "scheduled": "2027-03-02 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -341,8 +341,8 @@
       "cover": "28-A14-cover.jpg",
       "caption": "28-A14.txt",
       "state": "scheduled",
-      "suggested": "2027-04-03 20:00 Europe/London",
-      "scheduled": "2027-04-03 19:58 Europe/London",
+      "suggested": "2027-03-04 20:00 Europe/London",
+      "scheduled": "2027-03-04 19:58 Europe/London",
       "media_id": null
     },
     {
@@ -353,8 +353,248 @@
       "cover": "29-G11-cover.jpg",
       "caption": "29-G11.txt",
       "state": "scheduled",
+      "suggested": "2027-03-06 20:00 Europe/London",
+      "scheduled": "2027-03-06 19:58 Europe/London",
+      "media_id": null
+    },
+    {
+      "n": 30,
+      "id": "25G1",
+      "title": "GCSE 2025 01: The working looked almost right. 0 out of 2.",
+      "video": "30-25G1.mp4",
+      "cover": "30-25G1-cover.jpg",
+      "caption": "30-25G1.txt",
+      "state": "scheduled",
+      "suggested": "2027-03-09 20:00 Europe/London",
+      "scheduled": "2027-03-09 19:58 Europe/London",
+      "media_id": null
+    },
+    {
+      "n": 31,
+      "id": "25A1",
+      "title": "A-Level 2025 01: The diagram looked complete. 1 out of 4.",
+      "video": "31-25A1.mp4",
+      "cover": "31-25A1-cover.jpg",
+      "caption": "31-25A1.txt",
+      "state": "scheduled",
+      "suggested": "2027-03-11 20:00 Europe/London",
+      "scheduled": "2027-03-11 19:58 Europe/London",
+      "media_id": null
+    },
+    {
+      "n": 32,
+      "id": "25G2",
+      "title": "GCSE 2025 02: A long, detailed answer. 0 out of 12.",
+      "video": "32-25G2.mp4",
+      "cover": "32-25G2-cover.jpg",
+      "caption": "32-25G2.txt",
+      "state": "scheduled",
+      "suggested": "2027-03-13 20:00 Europe/London",
+      "scheduled": "2027-03-13 19:58 Europe/London",
+      "media_id": null
+    },
+    {
+      "n": 33,
+      "id": "25A2",
+      "title": "A-Level 2025 02: The formula was right. 2 out of 4.",
+      "video": "33-25A2.mp4",
+      "cover": "33-25A2-cover.jpg",
+      "caption": "33-25A2.txt",
+      "state": "scheduled",
+      "suggested": "2027-03-16 20:00 Europe/London",
+      "scheduled": "2027-03-16 19:58 Europe/London",
+      "media_id": null
+    },
+    {
+      "n": 34,
+      "id": "25B1",
+      "title": "BTEC Unit 3 2025 01: Many learners failed to score here. They forgot the NHS.",
+      "video": "34-25B1.mp4",
+      "cover": "34-25B1-cover.jpg",
+      "caption": "34-25B1.txt",
+      "state": "scheduled",
+      "suggested": "2027-03-18 20:00 Europe/London",
+      "scheduled": "2027-03-18 19:58 Europe/London",
+      "media_id": null
+    },
+    {
+      "n": 35,
+      "id": "25G3",
+      "title": "GCSE 2025 03: It used the case study. It still scored 0 out of 6.",
+      "video": "35-25G3.mp4",
+      "cover": "35-25G3-cover.jpg",
+      "caption": "35-25G3.txt",
+      "state": "scheduled",
+      "suggested": "2027-03-20 20:00 Europe/London",
+      "scheduled": "2027-03-20 19:58 Europe/London",
+      "media_id": null
+    },
+    {
+      "n": 36,
+      "id": "25A3",
+      "title": "A-Level 2025 03: The number was right. 3 out of 4.",
+      "video": "36-25A3.mp4",
+      "cover": "36-25A3-cover.jpg",
+      "caption": "36-25A3.txt",
+      "state": "scheduled",
+      "suggested": "2027-03-23 20:00 Europe/London",
+      "scheduled": "2027-03-23 19:58 Europe/London",
+      "media_id": null
+    },
+    {
+      "n": 37,
+      "id": "25G4",
+      "title": "GCSE 2025 04: The biggest number in the table was the wrong answer.",
+      "video": "37-25G4.mp4",
+      "cover": "37-25G4-cover.jpg",
+      "caption": "37-25G4.txt",
+      "state": "scheduled",
+      "suggested": "2027-03-25 20:00 Europe/London",
+      "scheduled": "2027-03-25 19:58 Europe/London",
+      "media_id": null
+    },
+    {
+      "n": 38,
+      "id": "25A4",
+      "title": "A-Level 2025 04: Two full paragraphs. 0 out of 8.",
+      "video": "38-25A4.mp4",
+      "cover": "38-25A4-cover.jpg",
+      "caption": "38-25A4.txt",
+      "state": "scheduled",
+      "suggested": "2027-03-27 20:00 Europe/London",
+      "scheduled": "2027-03-27 19:58 Europe/London",
+      "media_id": null
+    },
+    {
+      "n": 39,
+      "id": "25B2",
+      "title": "BTEC Unit 3 2025 02: \"Loan\" on its own did not score.",
+      "video": "39-25B2.mp4",
+      "cover": "39-25B2-cover.jpg",
+      "caption": "39-25B2.txt",
+      "state": "scheduled",
+      "suggested": "2027-03-30 20:00 Europe/London",
+      "scheduled": "2027-03-30 19:58 Europe/London",
+      "media_id": null
+    },
+    {
+      "n": 40,
+      "id": "25G5",
+      "title": "GCSE 2025 05: A full paragraph about social media. 0 out of 3.",
+      "video": "40-25G5.mp4",
+      "cover": "40-25G5-cover.jpg",
+      "caption": "40-25G5.txt",
+      "state": "scheduled",
+      "suggested": "2027-04-01 20:00 Europe/London",
+      "scheduled": "2027-04-01 19:58 Europe/London",
+      "media_id": null
+    },
+    {
+      "n": 41,
+      "id": "25A5",
+      "title": "A-Level 2025 05: The question asked for one benefit. This answer gave two. 2 out of 4.",
+      "video": "41-25A5.mp4",
+      "cover": "41-25A5-cover.jpg",
+      "caption": "41-25A5.txt",
+      "state": "scheduled",
+      "suggested": "2027-04-03 20:00 Europe/London",
+      "scheduled": "2027-04-03 19:58 Europe/London",
+      "media_id": null
+    },
+    {
+      "n": 42,
+      "id": "25G6",
+      "title": "GCSE 2025 06: The correct answer was in the box. 0 out of 2.",
+      "video": "42-25G6.mp4",
+      "cover": "42-25G6-cover.jpg",
+      "caption": "42-25G6.txt",
+      "state": "scheduled",
+      "suggested": "2027-04-06 20:00 Europe/London",
+      "scheduled": "2027-04-06 19:58 Europe/London",
+      "media_id": null
+    },
+    {
+      "n": 43,
+      "id": "25A6",
+      "title": "A-Level 2025 06: One phrase misread. 4 out of 12.",
+      "video": "43-25A6.mp4",
+      "cover": "43-25A6-cover.jpg",
+      "caption": "43-25A6.txt",
+      "state": "scheduled",
       "suggested": "2027-04-08 20:00 Europe/London",
       "scheduled": "2027-04-08 19:58 Europe/London",
+      "media_id": null
+    },
+    {
+      "n": 44,
+      "id": "25B3",
+      "title": "BTEC Unit 3 2025 03: The figure was correct. The brackets cost the mark. 4 out of 5.",
+      "video": "44-25B3.mp4",
+      "cover": "44-25B3-cover.jpg",
+      "caption": "44-25B3.txt",
+      "state": "scheduled",
+      "suggested": "2027-04-10 20:00 Europe/London",
+      "scheduled": "2027-04-10 19:58 Europe/London",
+      "media_id": null
+    },
+    {
+      "n": 45,
+      "id": "25G7",
+      "title": "GCSE 2025 07: \"CV\" is a recruitment document. It scored 0.",
+      "video": "45-25G7.mp4",
+      "cover": "45-25G7-cover.jpg",
+      "caption": "45-25G7.txt",
+      "state": "scheduled",
+      "suggested": "2027-04-13 20:00 Europe/London",
+      "scheduled": "2027-04-13 19:58 Europe/London",
+      "media_id": null
+    },
+    {
+      "n": 46,
+      "id": "25A7",
+      "title": "A-Level 2025 07: The question said \"profitability ratios\". This answer had none. 4 out of 12.",
+      "video": "46-25A7.mp4",
+      "cover": "46-25A7-cover.jpg",
+      "caption": "46-25A7.txt",
+      "state": "scheduled",
+      "suggested": "2027-04-15 20:00 Europe/London",
+      "scheduled": "2027-04-15 19:58 Europe/London",
+      "media_id": null
+    },
+    {
+      "n": 47,
+      "id": "25B4",
+      "title": "BTEC Unit 3 2025 04: Two roles of the FSCS. Only one counted. 1 out of 2.",
+      "video": "47-25B4.mp4",
+      "cover": "47-25B4-cover.jpg",
+      "caption": "47-25B4.txt",
+      "state": "scheduled",
+      "suggested": "2027-04-17 20:00 Europe/London",
+      "scheduled": "2027-04-17 19:58 Europe/London",
+      "media_id": null
+    },
+    {
+      "n": 48,
+      "id": "25G8",
+      "title": "GCSE 2025 08: 20% looked right. It scored 0 out of 2.",
+      "video": "48-25G8.mp4",
+      "cover": "48-25G8-cover.jpg",
+      "caption": "48-25G8.txt",
+      "state": "scheduled",
+      "suggested": "2027-04-20 20:00 Europe/London",
+      "scheduled": "2027-04-20 19:58 Europe/London",
+      "media_id": null
+    },
+    {
+      "n": 49,
+      "id": "25B5",
+      "title": "BTEC Unit 3 2025 05: ROCE. Many learners had not learnt it.",
+      "video": "49-25B5.mp4",
+      "cover": "49-25B5-cover.jpg",
+      "caption": "49-25B5.txt",
+      "state": "scheduled",
+      "suggested": "2027-04-22 20:00 Europe/London",
+      "scheduled": "2027-04-22 19:58 Europe/London",
       "media_id": null
     }
   ]
